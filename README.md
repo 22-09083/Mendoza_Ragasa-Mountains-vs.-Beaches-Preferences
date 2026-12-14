@@ -2,15 +2,15 @@
 
 ## 1. Group Information
 
-* **Group Name:**
+* **Group Name:** SuperTeam
 * **Members:** Mendoza, Jose Roart / Ragasa, Crist Gerrecho
 * **Topic:** Travel: Mountains vs. Beaches Preferences
-* **Video Link:**
+* **Video Link:** https://drive.google.com/drive/folders/10Lu6GMDllag_g1slFlxXBLYIZTTXOoN-?usp=drive_link
 
 ## 2. Dataset
 
 * **Dataset Title:** Mountains vs. Beaches Preference
-* **Source (URL or reference):**
+* **Source (URL or reference):** https://www.kaggle.com/datasets/jahnavipaliwal/mountains-vs-beaches-preference?resource=download
 * **Where the cleaned file came from:** (midterm folder), saved as `cleaned.csv`.
 * **Number of rows and columns after cleaning:** 52,444 rows and 14 columns (13 inputs and 1 target). There are no missing values and no duplicate rows after cleaning.
 
