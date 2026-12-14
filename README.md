@@ -14,10 +14,6 @@
 * **Where the cleaned file came from:** (midterm folder), saved as `cleaned.csv`.
 * **Number of rows and columns after cleaning:** 52,444 rows and 14 columns (13 inputs and 1 target). There are no missing values and no duplicate rows after cleaning.
 
-Cleaning steps:
-*
-*
-*
 
 ## 3. The Prediction Problem
 
