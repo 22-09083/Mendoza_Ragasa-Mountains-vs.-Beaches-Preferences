@@ -42,9 +42,9 @@ The training R-squared is 0.0007 (adjusted 0.0002), and the 5-fold cross-validat
 
 **What the numbers mean for our topic:** The model explains almost none of the variation in vacation budget. Predictions are typically off by about 1,125 on budgets that range from 500 to 4,999, which is the same error as guessing the average budget (about 2,743) for everyone. Mountain lovers (average about 2,731) and beach lovers (about 2,745) spend almost the same.
 
-![This is a image](https://github.com/22-09083/Mendoza_Ragasa-Mountains-vs.-Beaches-Preferences/blob/main/results/ACTUAL%20VS.%20PREDICTED.png?raw=true)
+![This is a image](https://github.com/22-09083/Mendoza_Ragasa-Mountains-vs.-Beaches-Preferences/blob/main/results/metrics.png?raw=true)
 
-![This is a image](https://github.com/22-09083/IMAGE-TEST/blob/main/01_statewide_trend.png?raw=true)
+![This is a image]([https://github.com/22-09083/IMAGE-TEST/blob/main/01_statewide_trend.png?raw=true](https://github.com/22-09083/Mendoza_Ragasa-Mountains-vs.-Beaches-Preferences/blob/main/results/ACTUAL%20VS.%20PREDICTED.png?raw=true))
 
 ## 6. Testing on New Data
 
