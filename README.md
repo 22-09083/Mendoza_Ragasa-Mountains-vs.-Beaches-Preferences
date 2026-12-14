@@ -44,7 +44,7 @@ The training R-squared is 0.0007 (adjusted 0.0002), and the 5-fold cross-validat
 
 ![This is a image](https://github.com/22-09083/Mendoza_Ragasa-Mountains-vs.-Beaches-Preferences/blob/main/results/metrics.png?raw=true)
 
-![This is a image]([https://github.com/22-09083/IMAGE-TEST/blob/main/01_statewide_trend.png?raw=true](https://github.com/22-09083/Mendoza_Ragasa-Mountains-vs.-Beaches-Preferences/blob/main/results/ACTUAL%20VS.%20PREDICTED.png?raw=true))
+![This is a image](https://github.com/22-09083/IMAGE-TEST/blob/main/01_statewide_trend.png?raw=true](https://github.com/22-09083/Mendoza_Ragasa-Mountains-vs.-Beaches-Preferences/blob/main/results/ACTUAL%20VS.%20PREDICTED.png?raw=true)
 
 ## 6. Testing on New Data
 
